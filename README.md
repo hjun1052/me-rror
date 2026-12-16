@@ -82,6 +82,7 @@ npm run dev       # 로컬 API 서버(127.0.0.1:8787) + Vite(http://localhost:51
 
 ## 크레딧 / 라이선스
 
+- 이 프로젝트 코드 — MIT (`LICENSE`). 아래 서드파티 자산은 각자의 라이선스를 따릅니다.
 - MediaPipe Face Landmarker, Selfie Multiclass Segmenter, canonical face model — Apache-2.0 (Google).
 - 몸·옷 — Microsoft Rocketbox Avatar Library, MIT (Copyright (c) Microsoft Corporation, `public/bodies/LICENSE-Rocketbox.txt`).
 - 테스트용 헤드 스캔 `public/test/LeePerrySmith.glb` — Lee Perry-Smith, Infinite-Realities, CC BY 3.0 (three.js 예제 경유). 테스트 모드 전용.
