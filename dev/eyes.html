@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Eyes harness</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #26262a; color: #ddd; font: 12px system-ui, sans-serif; overflow: hidden; }
+    #view { position: fixed; inset: 0; }
+    #ui { position: fixed; top: 8px; left: 8px; background: #000a; padding: 8px; border-radius: 6px; }
+    #ui label { display: block; margin: 2px 0; }
+    #ui input[type=range] { width: 140px; vertical-align: middle; }
+    #tex { position: fixed; right: 8px; top: 8px; display: flex; flex-direction: column; gap: 4px; align-items: flex-end; }
+    #tex canvas { width: 180px; border: 1px solid #555; }
+    body.clean #ui, body.clean #tex { display: none; }
+  </style>
+</head>
+<body>
+  <div id="view"></div>
+  <div id="ui"></div>
+  <div id="tex"></div>
+  <script type="module" src="./eyesHarness.ts"></script>
+</body>
+</html>

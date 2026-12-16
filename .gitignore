@@ -1,0 +1,50 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.venv
+public/mediapipe
+e2e-out
+__pycache__
+public/test/realface
+public/models/depth-anything-v2-small
+
+# Personal capture data (face photos, scans, videos, screenshots) - never commit
+public/test/realface
+dev/photo
+dev/shots
+/*.jpg
+/*.png
+*.mov
+*.mp4
+*scan*.json
+e2e-out
+
+# Downloaded by `npm run setup`
+public/models
+
+# Local env / agent state
+.env
+.env.*
+.omx
+.claude
